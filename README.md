@@ -4,8 +4,7 @@ A small Flask app: type a name, a short bio and an image URL, and get a profile 
 
 | Valid card | Error message |
 |---|---|
-| ![Valid card](screenshots/valid.png) | ![Error message](screenshots/error.png) |
-
+| ![Valid card]Screenshot_20261214_212005.jpg
 ## Built with
 Python, Flask, HTML, CSS, JavaScript (fetch)
 
